@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pasta Nova</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Pasta Nova</h1>
+        <button type="button" id="btn-menu">☰ Menu</button>
+        <nav id="menu">
+            <a href="#accueil">Accueil</a>
+            <a href="#carte">Carte</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>Bienvenue</h2>
+            <p>Des pâtes fraîches, préparées chaque jour.</p>
+        </section>
+
+        <section id="carte">
+            <h2>Notre carte</h2>
+            <div class="plats">
+                <article>
+                    <img src="images/bolognaise.jpg" alt="Spaghetti bolognaise">
+                    <h3>Spaghetti bolognaise</h3>
+                    <p>18 DT</p>
+                </article>
+                <article>
+                    <img src="images/carbonara.jpg" alt="Tagliatelles carbonara">
+                    <h3>Tagliatelles carbonara</h3>
+                    <p>20 DT</p>
+                </article>
+                <article>
+                    <img src="images/arrabiata.jpg" alt="Penne arrabiata">
+                    <h3>Penne arrabiata</h3>
+                    <p>15 DT</p>
+                </article>
+                <article>
+                    <img src="images/pesto.jpg" alt="Fusilli au pesto">
+                    <h3>Fusilli au pesto</h3>
+                    <p>17 DT</p>
+                </article>
+                <article>
+                    <img src="images/lasagne.jpg" alt="Lasagnes">
+                    <h3>Lasagnes</h3>
+                    <p>22 DT</p>
+                </article>
+                <article>
+                    <img src="images/fruits-de-mer.jpg" alt="Linguine aux fruits de mer">
+                    <h3>Linguine aux fruits de mer</h3>
+                    <p>28 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>Pasta Nova est un restaurant imaginaire spécialisé dans les pâtes.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réservation</h2>
+            <form id="formulaire">
+                <fieldset>
+                <label>Nom</label>
+                <input type="text" id="nom"><br>
+                <label>Date</label>
+                <input type="date" id="date"><br>
+                <label>Nombre de personnes</label>
+                <input type="number" id="personnes" min="1"><br>
+                <button type="submit">Réserver</button></fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ouvert tous les jours de 12h à 23h</p>
+        <p>La Manouba. Téléphone : 48 080 590</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
