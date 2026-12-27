@@ -1,26 +1,119 @@
 body {
-  margin: 0;
-  font-family: Verdana, sans-serif;
-  text-align: center;
-  background: #f0fdfa;
-  color: #123330;
+    margin: 0;
+    font-family: Arial;
+    line-height: 1.5;
+    background-color: #d8d6e4;
+    color: #222244;
+}
+
+/* Deux colone : gauche et droite */
+.page {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
 }
 
 header {
-  padding: 1rem;
-  background: #115e59;
-  color: #ffffff;
+    background-color: #c43ca7;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header img {
+    width: 130px;
+    border: 5px solid #bba677;
+}
+
+header a {
+    color: white;
+}
+nav {
+    background-color: #e279bf;
+    text-align: center;
+    padding: 8px;
+}
+
+nav a {
+    display: inline-block;
+    padding: 6px 10px;
+    color: #800f5a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    border-left: 6px solid #5432c4;
+    padding: 5px 20px 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #5b3cc4;
+}
+
+.badges {
+    padding: 0;
+}
+
+.badges li {
+    display: inline-block;
+    background-color: #bbecdf;
+    color: #0b5945;
+    padding: 5px 14px;
+    margin: 4px;
+}
+.cache {
+    display: none;
+}
+
+label, input, textarea {
+    display: block;
+    width: 95%;
+}
+
+input, textarea {
+    padding: 8px;
+    border: 1px solid #999999;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #5b3cc4;
 }
 
 button {
-  margin: 0.3rem;
-  padding: 0.8rem 1.5rem;
-  font-size: 1rem;
-  background: #ffb4a2;
-  color: #123330;
-  border: none;
+    background-color: #c79953;
+    color: white;
+    border: none;
+    padding: 8px 14px;
 }
 
-#resultat {
-  font-weight: bold;
+footer {
+    text-align: center;
+    padding: 15px;
+}
+body.sombre {
+    background-color: #211f35;
+    color: #eeeeee;
+}
+
+.sombre section {
+    background-color: #25223f;
+}
+
+.sombre h2 {
+    color: #c3b2ff;
+}
+@media (max-width: 600px) {
+    .page {
+        grid-template-columns: 1fr;
+    }
 }
