@@ -1,18 +1,84 @@
-body { font-family: Arial; text-align: center; }
-header, footer { background: rgb(97, 174, 197); color: white; padding: 10px; }
-nav a { color: white; margin: 10px; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #fff8ef;
+    color: #3d2b1f;
+}
 
-.plats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-article { border: 1px solid gray; transition: 0.3s; }
-article:hover { background: #eee; }
-article img { width: 100%; height: 400px; object-fit: cover; }
+/* En-tête */
+header { padding: 30px 10px 10px; }
+h1 {
+    margin: 0 0 15px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 3.2rem;
+    color: #9b2c2c;
+    transition: 0.3s;
+}
+h1:hover { transform: scale(1.08); }
+nav a {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    background: #fdecd8;
+    color: #9b2c2c;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover { background: #9b2c2c; color: white; }
+h2 { color: #9b2c2c; }
+footer { background: #fdecd8; padding: 10px; }
 
-#reservation { text-align: left; padding: 20px; }
+/* Bouton Réserver */
+.bouton {
+    display: inline-block;
+    padding: 10px 30px;
+    background: #2f6b3f;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.bouton:hover { background: #9b2c2c; }
+
+/* Cartes des plats */
+.plats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    max-width: 900px;
+    margin: auto;
+    padding: 0 10px;
+}
+article {
+    background: white;
+    border: 1px solid #f0d9c0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+/* La carte et la photo grandissent au survol */
+article:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 20px #e5c9a8;
+}
+article img { width: 100%; height: 180px; object-fit: cover; }
+#reservation { text-align: left; max-width: 500px; margin: auto; padding: 20px; }
+input { margin: 5px 0 10px; padding: 6px; }
+button {
+    background: #2f6b3f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+}
 
 #btn-menu { display: none; }
-
 @media (max-width: 600px) {
-    article img { height: 150px; }
+    .plats { grid-template-columns: 1fr 1fr; }
+    article img { height: 120px; }
     #btn-menu { display: inline; }
     nav { display: none; }
     nav.ouvert { display: block; }
