@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+  background: #f0fdfa;
+  color: #123330;
+}
+
+header {
+  padding: 1rem;
+  background: #115e59;
+  color: #ffffff;
+}
+
+button {
+  margin: 0.3rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background: #ffb4a2;
+  color: #123330;
+  border: none;
+}
+
+#resultat {
+  font-weight: bold;
+}
