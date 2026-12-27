@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  text-align: center;
+  background: #faf5ff;
+  color: #4c1d95;
+}
+
+header {
+  padding: 3rem 1rem 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 3rem;
+  color: #7e22ce;
+}
+
+ul {
+  max-width: 22rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+  list-style: none;
+}
+
+li a {
+  display: block;
+  margin-bottom: 1rem;
+  padding: 1.2rem;
+  background: #e9d5ff;
+  border-radius: 2rem;
+  color: #4c1d95;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* La carte monte et change de couleur au survol */
+li a:hover {
+  transform: translateY(-0.4rem);
+  background: #c4b5fd;
+  box-shadow: 0 0.5rem 1rem #ddd6fe;
+}
