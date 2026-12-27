@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mon CV</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page" id="haut">
+    <header>
+        <img src="images/photo.jpg" alt="Photo de Mariem Belhadj">
+        <h1>Mariem Belhadj</h1>
+        <p>Étudiante en 2ème année Business Intelligence à l'ESEN.</p>
+        <p>E-mail : <a href="mailto:mariem.benelhaj@esen.tn">mariem.benelhaj@esen.tn</a></p>
+        <p>Téléphone : 23 483 107</p>
+    </header>
+
+    <div class="contenu">
+    <nav>
+        <a href="#formation">Formation</a>
+        <a href="#experience">Expérience</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a><br>
+        <button type="button" id="btn">Changer de mode</button>
+    </nav>
+
+    <main>
+        <section id="formation">
+            <h2>Formation:</h2>
+            <article>
+                <h3>Bac+2(En cours de terminer licence en informatique de gestion)</h3>
+            </article>
+        </section>
+
+        <section id="experience">
+            <h2>Expérience / Stage:</h2>
+            <article>
+                <h3>Stage à Attijari Bank(été 2026)</h3>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences:</h2>
+            <button type="button" id="btnc">Afficher / masquer</button>
+            <ul class="badges" id="liste-comp">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>SQL</li>
+                <li>PowerPoint</li>
+            </ul>
+            <h3>Langues:</h3>
+            <ul class="badges">
+                <li>Arabe (langue maternelle)</li>
+                <li>Français (bon niveau)</li>
+                <li>Anglais (bon niveau)</li>
+                <li>Allemand (niveau limité)</li>
+            </ul>
+        </section>
+
+        <section id="projets">
+            <h2>Projets:</h2>
+            <p>Projets universitaires : des projets d'études réalisés dans les différentes matières.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact:</h2>
+            <h3>Envoyez-moi un message:</h3>
+            <form id="formulaire">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom"><br>
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email"><br>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea><br><br>
+                <button type="submit">Envoyer</button>
+                <p id="resultat"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <a href="#haut">Retour en haut</a>
+    </footer>
+    </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
