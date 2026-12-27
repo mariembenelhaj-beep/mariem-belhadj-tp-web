@@ -1,34 +1,53 @@
 body {
     margin: 0;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     line-height: 1.5;
-    background-color: #d8d6e4;
-    color: #222244;
+    background-color: #faf5ff;
+    color: #3b2251;
 }
 
-/* Deux colone : gauche et droite */
+/* Deux colonnes : gauche et droite */
 .page {
     display: grid;
     grid-template-columns: 1fr 2fr;
 }
 
 header {
-    background-color: #c43ca7;
+    background-color: #7e4a9e;
     color: white;
     text-align: center;
     padding: 30px 15px;
 }
 
+/* Photo ronde */
 header img {
-    width: 130px;
-    border: 5px solid #bba677;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
 header a {
     color: white;
 }
+
+/* Bouton Me contacter */
+.bouton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    background-color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+header a.bouton {
+    color: #7e4a9e;
+}
+
 nav {
-    background-color: #e279bf;
+    background-color: #f0e1fa;
     text-align: center;
     padding: 8px;
 }
@@ -36,7 +55,7 @@ nav {
 nav a {
     display: inline-block;
     padding: 6px 10px;
-    color: #800f5a;
+    color: #7e4a9e;
     font-weight: bold;
     text-decoration: none;
 }
@@ -51,13 +70,13 @@ main {
 
 section {
     background-color: white;
-    border-left: 6px solid #5432c4;
+    border-left: 4px solid #7e4a9e;
     padding: 5px 20px 20px;
     margin-bottom: 20px;
 }
 
 h2 {
-    color: #5b3cc4;
+    color: #7e4a9e;
 }
 
 .badges {
@@ -66,11 +85,13 @@ h2 {
 
 .badges li {
     display: inline-block;
-    background-color: #bbecdf;
-    color: #0b5945;
+    background-color: #f0e1fa;
+    color: #7e4a9e;
     padding: 5px 14px;
     margin: 4px;
+    border-radius: 4px;
 }
+
 .cache {
     display: none;
 }
@@ -82,36 +103,39 @@ label, input, textarea {
 
 input, textarea {
     padding: 8px;
-    border: 1px solid #999999;
+    border: 1px solid #c9a8dd;
 }
 
 input:focus, textarea:focus {
-    border: 2px solid #5b3cc4;
+    border: 2px solid #7e4a9e;
 }
 
 button {
-    background-color: #c79953;
+    background-color: #7e4a9e;
     color: white;
     border: none;
     padding: 8px 14px;
+    border-radius: 5px;
 }
 
 footer {
     text-align: center;
     padding: 15px;
 }
+
 body.sombre {
-    background-color: #211f35;
+    background-color: #1e1328;
     color: #eeeeee;
 }
 
 .sombre section {
-    background-color: #25223f;
+    background-color: #2e1f3d;
 }
 
 .sombre h2 {
-    color: #c3b2ff;
+    color: #e9c8ff;
 }
+
 @media (max-width: 600px) {
     .page {
         grid-template-columns: 1fr;
