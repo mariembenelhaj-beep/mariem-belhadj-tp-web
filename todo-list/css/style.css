@@ -1,0 +1,14 @@
+body { font-family: Arial; text-align: center; font-size: 24px; color: rgb(173, 91, 169); background: lightblue; }
+main { background: rgb(109, 171, 212); max-width: 800px; min-height: 80vh; margin: 20px auto; padding: 20px; }
+h1 { font-size: 50px; }
+input, button { font-size: 24px; padding: 10px; }
+ul { list-style: none; padding: 0; }
+li { margin: 15px; }
+.fait { text-decoration: line-through; }
+
+@media (max-width: 600px) {
+    body { font-size: 18px; }
+    h1 { font-size: 32px; }
+    input { width: 90%; }
+    input, button { font-size: 18px; }
+}
