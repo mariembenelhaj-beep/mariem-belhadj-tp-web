@@ -141,3 +141,24 @@ body.sombre {
         grid-template-columns: 1fr;
     }
 }
+/* Cartes des projets */
+.projet {
+    border: 1px solid #c9a8dd;
+    border-radius: 8px;
+    padding: 0 15px 15px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.projet:hover {
+    transform: translateY(-4px);
+}
+
+.projet a {
+    color: #7e4a9e;
+    font-weight: bold;
+}
+
+.sombre .projet a {
+    color: #e9c8ff;
+}
