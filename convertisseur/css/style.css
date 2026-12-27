@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: #f0fdfa;
+  color: #208b82;
+}
+
+header {
+  padding: 1rem;
+  text-align: center;
+  background: #115e59;
+  color: #ffffff;
+}
+
+main {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 25rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+input, select, button {
+  padding: 0.6rem;
+  font: inherit;
+}
+body{color: rgb(212, 91, 186);}
+
+button {
+  background: #ffb4a2;
+  color: #24645e;
+  border: none;
+}
+
+#resultat {
+  text-align: center;
+  font-weight: bold;
+}
